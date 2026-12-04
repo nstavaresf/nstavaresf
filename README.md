@@ -14,4 +14,4 @@ Focusing on **Cloud Architecture**, **Infrastructure as Code (IaC)**, and **Ente
 * **Partner & Marketplace Readiness:** Packaging raw HCL templates with UI schemas (`schema.yaml`) for self-service deployments.
 * **Zero-Touch & Endpoint Automation:** Automating Windows provisioning (**Entra ID / Intune**) and administrative workflows via PowerShell.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/onatanaeltavares/)
+[![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=dark&perline=9)](https://www.linkedin.com/in/onatanaeltavares/)
